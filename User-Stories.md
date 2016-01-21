@@ -1,4 +1,5 @@
-User
+User    
+
 1) As a user, I want to deal cards button, so I can continue playing the game.  
 Conversation:  
 - It will deal 4 new cards for the user to play.  
@@ -33,7 +34,8 @@ Confirmation:
 - Check that the user filled in both text boxes.    
 - Check the source column to see if it has any cards.
 
-Developer
+Developer    
+
 1) As a developer, I want to remember what cards have been drawn, so the user can play.   
 Conversation:    
 - Stateless.     

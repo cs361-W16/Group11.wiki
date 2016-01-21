@@ -1,41 +1,45 @@
 User
-1)	As a user, I want to deal cards button, so I can continue playing the game.
-	Conversation:
-		- It will deal 4 new cards for the user to play.
-		- Button is in the same place each turn of the game.
-		- Once clicked, it refreshes the page after the change has taken place.
-	Confirmation:
-		- Check that it puts 4 cards on an empty page.
-		- Check that it puts 4 new cards down when the table is partially filled.
+1) As a user, I want to deal cards button, so I can continue playing the game.  
+Conversation:  
+- It will deal 4 new cards for the user to play.  
+- Button is in the same place each turn of the game.   
+- Once clicked, it refreshes the page after the change has taken place.    
+   
+Confirmation:    
+- Check that it puts 4 cards on an empty page.    
+- Check that it puts 4 new cards down when the table is partially filled.   
 		
-2) 	As a user, I want a remove card button, so I can beat the game.
-	Conversation:
-		- Removes card at specified column.
-		- Button is in the same place each turn of the game.
-		- Once clicked, it refreshes the page after the change has taken place.
-	Confirmation:
-		- Check that it removes the card that is on top of the specific column.
-		- Check that it shows an error when trying to remove a card that is not there.
-		- Check that it shows an error if the user does not specify a column.
+2) As a user, I want a remove card button, so I can beat the game.   
+Conversation:    
+- Removes card at specified column.    
+- Button is in the same place each turn of the game.    
+- Once clicked, it refreshes the page after the change has taken place.    
+   
+Confirmation:    
+- Check that it removes the card that is on top of the specific column.    
+- Check that it shows an error when trying to remove a card that is not there.    
+- Check that it shows an error if the user does not specify a column.    
 		
-3)	As a user, I want a move card button, so I can add some strategy to the game.
-	Conversation:
-		- Move a card from one column to another.
-		- It will need two text boxes for user input.
-		- Button is in the same place each turn of the game.
-		- Once clicked, it refreshes the page after the change has taken place.
-	Confirmation:
-		- Check that it moves the card from one column to the other.
-		- Check that the user inputted correct inputs.
-		- Check that the user filled in both text boxes.
-		- Check the source column to see if it has any cards.
+3) As a user, I want a move card button, so I can add some strategy to the game.    
+Conversation:    
+- Move a card from one column to another.    
+- It will need two text boxes for user input.    
+- Button is in the same place each turn of the game.     
+- Once clicked, it refreshes the page after the change has taken place.    
+    
+Confirmation:   
+- Check that it moves the card from one column to the other.    
+- Check that the user inputted correct inputs.     
+- Check that the user filled in both text boxes.    
+- Check the source column to see if it has any cards.
 
 Developer
-1) As a developer, I want to remember what cards have been drawn, so the user can play.
-	Conversation:
-		- Stateless.
-		- Will play all 52 cards once in a single game.
-	Confirmation:
-		- Check to see if every card has been dealt in a single game.
-		- Check to see if removing cards has any effect on the cards that will be drawn.
+1) As a developer, I want to remember what cards have been drawn, so the user can play.   
+Conversation:    
+- Stateless.     
+- Will play all 52 cards once in a single game.    
+   
+Confirmation:    
+- Check to see if every card has been dealt in a single game.    
+- Check to see if removing cards has any effect on the cards that will be drawn.
 

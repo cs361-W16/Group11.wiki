@@ -1,6 +1,7 @@
 User    
 
-1) As a user, I want to deal cards button, so I can continue playing the game.  
+(**Shotaro**)  
+As a user, I want to deal cards button, so I can continue playing the game.  
 Conversation:  
 - It will deal 4 new cards for the user to play.  
 - Button is in the same place each turn of the game.   
@@ -10,7 +11,8 @@ Confirmation:
 - Check that it puts 4 cards on an empty page.    
 - Check that it puts 4 new cards down when the table is partially filled.   
 		
-2) As a user, I want a remove card button, so I can beat the game.   
+(**William**)   
+As a user, I want a remove card button, so I can beat the game.   
 Conversation:    
 - Removes card at specified column.    
 - Button is in the same place each turn of the game.    
@@ -21,7 +23,8 @@ Confirmation:
 - Check that it shows an error when trying to remove a card that is not there.    
 - Check that it shows an error if the user does not specify a column.    
 		
-3) As a user, I want a move card button, so I can add some strategy to the game.    
+(**Jaydeep**)   
+As a user, I want a move card button, so I can add some strategy to the game.    
 Conversation:    
 - Move a card from one column to another.    
 - It will need two text boxes for user input.    
@@ -36,7 +39,8 @@ Confirmation:
 
 Developer    
 
-1) As a developer, I want to remember what cards have been drawn, so the user can play.   
+(**Daniel**)   
+As a developer, I want to remember what cards have been drawn, so the user can play.   
 Conversation:    
 - Stateless.     
 - Will play all 52 cards once in a single game.    

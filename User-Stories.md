@@ -40,7 +40,7 @@ Confirmation:
 Developer    
 
 (**Daniel**)   
-As a developer, I want to remember the number of cards drawn, so the the game can end.   
+As a developer, I want to remember the number of cards drawn, so we can track the game state(end or not).   
 Conversation:    
 - Stateless.    
 - Will play all 52 cards in a single game.  

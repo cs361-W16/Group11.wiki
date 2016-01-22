@@ -40,6 +40,18 @@ Confirmation:
 Developer    
 
 (**Daniel**)   
+As a developer, I want to remember the number of cards drawn, so the the game can end.   
+Conversation:    
+- Stateless.    
+- Will play all 52 cards in a single game.  
+   
+Confirmation:    
+- Check to see if number of cards used is 52.
+- Check to see if number of cards left is 48 after one deal.
+- Check to see if removing cards from an empty deck would cause error.
+
+
+(**Unassigned**)   
 As a developer, I want to remember what cards have been drawn, so the user can play.   
 Conversation:    
 - Stateless.     
@@ -48,4 +60,3 @@ Conversation:
 Confirmation:    
 - Check to see if every card has been dealt in a single game.    
 - Check to see if removing cards has any effect on the cards that will be drawn.
-

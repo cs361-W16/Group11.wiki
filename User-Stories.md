@@ -50,6 +50,15 @@ Confirmation:
 - Check to see if number of cards left is 48 after one deal.
 - Check to see if removing cards from an empty deck would cause error.
 
+(**Unassigned**)   
+As a developer, I want the deck to be shuffled, so players won’t play the same game twice (player won’t leave game)
+
+Conversation:
+This will cause the deck to be shuffled every new game, making the game different every time
+
+Confirmation:
+Draw first card from deck and save it, shuffle, draw first card from deck and compare
+Start game and deal, record the first four cards. Start another new game and deal, compare the cards
 
 (**Unassigned**)   
 As a developer, I want to remember what cards have been drawn, so the user can play.   
